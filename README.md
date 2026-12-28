@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Iqyan Rosyadi
 
-<!--
-**Iqyan-gllxy/Iqyan-gllxy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Digital Business student at Universitas Negeri Surabaya. I work on procurement, business analysis and AI automation with n8n and RAG.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[DocLens](https://github.com/Iqyan-gllxy/DocLens)**: checks documents against your own requirements, compares fields and reviews citations
+- **[Portfolio](https://iqyan-gllxy.github.io/portofolio-website/)**: procurement AI assistant, OPTIGRID, FINRECAP and more
+- **[Digital agriculture ecosystem](https://github.com/Iqyan-gllxy/ekosistem-digital-pertanian)**: web designs and the AgroDigital prototype
+- **[Python coursework](https://github.com/Iqyan-gllxy/alpro-python)**: cinema ticketing and cashier apps
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/iamruddin-iqyan-rosyadi/) · [CV](https://iqyan-gllxy.github.io/portofolio-website/Profile.pdf)
