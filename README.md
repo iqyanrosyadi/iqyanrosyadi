@@ -14,4 +14,4 @@ Digital Business student at Universitas Negeri Surabaya. I work on procurement, 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/iamruddin-iqyan-rosyadi/) · [CV](https://iqyanrosyadi.github.io/portofolio-website/Profile.pdf)
+[LinkedIn](https://www.linkedin.com/in/iamruddin-iqyan-rosyadi/) · [CV](https://iqyanrosyadi.github.io/portofolio-website/Iqyan-Rosyadi-CV.pdf)
